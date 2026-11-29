@@ -1,4 +1,4 @@
-# Sasoi (誘い) — Autonomous AI Agents for Honeypot Orchestration
+# Sasoi (誘い) Honeypot Orchestration
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
